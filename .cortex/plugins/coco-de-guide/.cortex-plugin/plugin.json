@@ -1,0 +1,12 @@
+{
+  "name": "coco-de-guide",
+  "version": "1.0.0",
+  "description": "Data engineering guide plugin: dbt skills, subagents, and hooks for this project",
+  "author": {
+    "name": "Nivotiana Rajaofetra",
+    "email": "nivotiana.rajaofetra@snowflake.com"
+  },
+  "skills": ["./skills"],
+  "agents": "./agents",
+  "hooks": "./hooks/hooks.json"
+}
